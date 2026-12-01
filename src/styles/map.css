@@ -1,0 +1,122 @@
+/* Responsive map: artwork and readable venue details occupy separate rows. */
+.map-card {
+  display: block;
+  height: auto;
+  padding: 0;
+  margin: 28px 0 18px;
+  border: 1px solid #cbb98f;
+  border-radius: 26px;
+  background: #fffaf1;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--wine);
+  box-shadow: 0 10px 28px #6e1f2f0a;
+  isolation: isolate;
+}
+.venue-map-art {
+  display: block;
+  position: relative;
+  aspect-ratio: 20 / 13;
+  overflow: hidden;
+  background: #ececde;
+}
+.map-card .venue-map-art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  position: absolute;
+  inset: 0;
+}
+.map-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 8px 12px;
+  border: 1px solid #d7c9ac;
+  background: #fffaf1ed;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #725b42;
+}
+.map-disclaimer {
+  position: absolute;
+  bottom: 11px;
+  right: 13px;
+  color: #655f50;
+  background: #fffaf1dd;
+  padding: 4px 7px;
+  border-radius: 6px;
+  font-size: 10px;
+  letter-spacing: 0.3px;
+}
+.venue-map-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  padding: 20px 22px 22px;
+  border-top: 1px solid #d8cbb1;
+}
+.venue-map-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.venue-map-caption {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #806c5a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.venue-map-caption span {
+  font-size: 19px;
+  color: var(--wine);
+}
+.venue-pin {
+  animation: venue-pin-float 3s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.location-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+}
+.location-buttons .btn {
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 8px;
+  letter-spacing: 0.25px;
+  font-size: 12px;
+}
+@keyframes venue-pin-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+@media (max-width: 350px) {
+  .location-buttons {
+    grid-template-columns: 1fr;
+  }
+  .venue-map-info {
+    padding: 18px;
+  }
+  .map-badge {
+    font-size: 9px;
+    left: 10px;
+    top: 10px;
+  }
+}

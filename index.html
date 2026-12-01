@@ -1,0 +1,313 @@
+<!-- Generated from src/layout.html and src/components. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#6e1f2f" />
+    <title>Siva Shankar & Lucky · A celebration of love</title>
+    <link rel="stylesheet" href="src/styles/index.css" />
+  </head>
+
+  <body class="locked">
+    <svg style="position: absolute; width: 0; height: 0" aria-hidden="true">
+  <defs>
+    <symbol id="ganesh" viewBox="0 0 100 100">
+      <g
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M38 32Q50 19 62 32L59 22H41Z M44 18L50 10 56 18M39 38C16 23 12 64 34 65L39 49M61 38C84 23 88 64 66 65L61 49M40 35Q50 29 60 35L61 49Q57 58 52 60L52 71Q52 83 64 77Q70 72 62 69M40 36L39 48Q41 58 47 60M45 43h1M55 43h1M50 37v6M34 64Q20 72 26 82Q35 89 46 81M66 62Q80 70 76 82Q67 89 57 83M21 89Q50 96 79 89M31 55l-6-7M69 55l6-7"
+        />
+        <path d="M46 52q4 3 8 0" />
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<div class="opening" id="opening">
+  <img class="opening-rose a rose-asset" alt="" /><img class="opening-rose b rose-asset" alt="" />
+  <div class="opening-content">
+    <div class="eyebrow">A little book of forever</div>
+    <button
+      class="book"
+      id="book"
+      aria-label="Open Siva Shankar and Lucky's wedding invitation"
+      disabled
+    >
+      <div class="book-cover">
+        <svg class="ganesh">
+          <use href="#ganesh" />
+        </svg>
+        <div class="book-title">Siva Shankar<i>&</i>Lucky</div>
+        <small>The wedding invitation<br />January 2027</small>
+      </div>
+    </button>
+    <div class="tap" id="load-status" role="status">
+      <span class="loader"></span>Preparing your invitation
+    </div>
+  </div>
+</div>
+<div class="decor left"><img class="rose rose-asset" alt="" /></div>
+<div class="decor right"><img class="rose rose-asset" alt="" /></div>
+<button class="music" id="music-button" aria-label="Play music" hidden>♫</button
+><audio id="music" preload="auto" loop src="assets/audio/wedding-instrumental.mp3"></audio>
+
+    <main id="main" inert>
+      <section class="hero" id="home">
+  <div class="garlands" id="garlands"></div>
+  <div class="hero-arch">
+    <img src="assets/images/couple-by-the-sea.jpg" alt="" id="hero-photo" />
+  </div>
+  <div class="hero-content">
+    <svg class="ganesh">
+      <use href="#ganesh" />
+    </svg>
+    <div class="eyebrow">Together with their families</div>
+    <h1 class="typed" data-name="Siva Shankar">Siva Shankar</h1>
+    <p class="parent">Son of Balaram Mahapatro<br />& Sarala Mahapatro</p>
+    <div class="amp">&</div>
+    <h1 class="typed bride" data-name="Lucky">Lucky</h1>
+    <p class="parent">Daughter of Kamana Sahu<br />& Amita Sahu</p>
+    <p class="invite-line">With joyful hearts, we invite you<br />to celebrate our wedding.</p>
+    <a class="scroll-arrow" href="#save-date" aria-label="Scroll to save the date">⌄</a>
+  </div>
+</section>
+
+      <section class="section date-section reveal" id="save-date">
+  <div class="eyebrow">Our forever begins</div>
+  <h2>Save the Date</h2>
+  <p class="sub">A moment to treasure.<br />A lifetime to look forward to.</p>
+  <div class="scroll-shell" id="scroll-shell">
+    <div class="rod"></div>
+    <div class="scroll-paper" id="date-paper" aria-hidden="true">
+      <div class="scroll-inner">
+        <img class="corner-rose rose-asset" alt="" /><img
+          class="corner-rose second rose-asset"
+          alt=""
+        /><svg class="ganesh">
+          <use href="#ganesh" />
+        </svg>
+        <div class="date-number">28</div>
+        <div class="date-month">January 2027</div>
+        <p class="date-meta">Thursday · Pheras at 12 noon<br />Jaganthapuru</p>
+      </div>
+    </div>
+    <button
+      class="tassel"
+      id="tassel"
+      aria-label="Pull to reveal wedding date"
+      aria-expanded="false"
+      aria-controls="date-paper"
+    >
+      <span>♜</span>
+    </button>
+  </div>
+  <p class="pull-hint" id="pull-hint">
+    <span class="finger">☟</span> Pull or tap the golden tassel
+  </p>
+  <div class="countdown" id="countdown" role="timer"></div>
+  <button class="btn" id="calendar">Add to calendar</button>
+</section>
+
+      <section class="section reveal" id="festivities">
+  <div class="eyebrow">Let the celebrations begin</div>
+  <h2>Wedding Festivities</h2>
+  <p class="sub">A little music, a little colour,<br />and a whole lot of love.</p>
+  <div
+    class="carousel"
+    id="events"
+    role="region"
+    aria-label="Wedding festivities carousel"
+    tabindex="0"
+  ></div>
+  <div class="controls" data-for="events">
+    <button class="arrow" data-step="-1" aria-label="Previous function">‹</button>
+    <div class="dots"></div>
+    <button class="arrow" data-step="1" aria-label="Next function">›</button>
+  </div>
+</section>
+
+      <section class="section story reveal">
+  <div class="eyebrow">Better, together</div>
+  <h2>Our Story</h2>
+  <p class="sub">
+    Little moments. Endless happiness.<br />Our favourite place is beside each other.
+  </p>
+  <div
+    class="carousel"
+    id="photos"
+    role="region"
+    aria-label="Our story photo carousel"
+    tabindex="0"
+  >
+    <figure class="slide" style="margin: 0">
+      <img
+        src="assets/images/couple-by-the-sea.jpg"
+        alt="Siva Shankar and Lucky together by the sea"
+      />
+      <figcaption>With you, every tide feels like home.</figcaption>
+    </figure>
+    <figure class="slide" style="margin: 0">
+      <img src="assets/images/couple-on-scooter.jpg" alt="The couple smiling on a red scooter" />
+      <figcaption>My favourite adventure is you.</figcaption>
+    </figure>
+    <figure class="slide" style="margin: 0">
+      <img
+        src="assets/images/couple-road-trip.jpg"
+        alt="The couple beside a car under green trees"
+      />
+      <figcaption>Side by side, wherever life goes.</figcaption>
+    </figure>
+    <figure class="slide" style="margin: 0">
+      <img
+        src="assets/images/couple-stone-building.jpg"
+        alt="The couple smiling beside a stone building"
+      />
+      <figcaption>A thousand little reasons to smile.</figcaption>
+    </figure>
+  </div>
+  <div class="controls" data-for="photos">
+    <button class="arrow" data-step="-1" aria-label="Previous photo">‹</button>
+    <div class="dots"></div>
+    <button class="arrow" data-step="1" aria-label="Next photo">›</button>
+  </div>
+</section>
+
+      <section class="section reveal">
+  <div class="reception">
+    <img class="flower rose-asset" alt="" /><img class="flower other rose-asset" alt="" />
+    <div class="sparkle">✧</div>
+    <div class="eyebrow">The celebration continues</div>
+    <h2>Grand<br />Reception</h2>
+    <div class="ornament">· ❦ ·</div>
+    <div class="date">2 February 2027</div>
+    <p>Tuesday · 1:00 pm<br />Visakhapatnam</p>
+    <p style="font-size: 12px; color: #dcc8a6">Dress as you love. Come as you are.</p>
+  </div>
+</section>
+
+      <section class="section reveal">
+  <div class="eyebrow">Meet us where love gathers</div>
+  <h2>The Wedding Venue</h2>
+  <p class="sub">Jaganthapuru</p>
+  <a
+    class="map-card"
+    href="https://maps.app.goo.gl/kCyMooeXWBJdoKqZ8"
+    target="_blank"
+    rel="noopener"
+    aria-label="Open Jaganthapuru wedding venue in Google Maps"
+  >
+    <span class="venue-map-art">
+      <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <pattern id="venue-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+            <path d="M28 0H0V28" fill="none" stroke="#c8c6ad" stroke-opacity=".2" />
+          </pattern>
+        </defs>
+        <rect width="400" height="260" fill="#ececde" />
+        <rect width="400" height="260" fill="url(#venue-grid)" />
+        <path
+          d="M-20 200Q60 130 107 195T230 262M327-20Q292 53 345 105T426 170"
+          fill="none"
+          stroke="#cadbcf"
+          stroke-width="47"
+        />
+        <g fill="#dce1c9">
+          <rect x="35" y="28" width="74" height="46" rx="14" />
+          <rect x="151" y="15" width="66" height="54" rx="16" />
+          <rect x="258" y="178" width="90" height="56" rx="17" />
+          <rect x="16" y="103" width="58" height="40" rx="12" />
+        </g>
+        <path
+          d="M-20 89Q109 112 175 73T420 59M83-20Q119 80 143 136T174 280M-20 225Q111 162 210 170T420 211M273-20Q245 92 269 147T300 280"
+          fill="none"
+          stroke="#d9d4bf"
+          stroke-width="18"
+        />
+        <path
+          d="M-20 89Q109 112 175 73T420 59M83-20Q119 80 143 136T174 280M-20 225Q111 162 210 170T420 211M273-20Q245 92 269 147T300 280"
+          fill="none"
+          stroke="#fffdf4"
+          stroke-width="12"
+        />
+        <g fill="#a7bb99" opacity=".65">
+          <circle cx="49" cy="49" r="10" />
+          <circle cx="67" cy="54" r="8" />
+          <circle cx="304" cy="204" r="13" />
+          <circle cx="325" cy="214" r="8" />
+          <circle cx="189" cy="38" r="11" />
+        </g>
+        <path
+          d="M70 206Q112 181 155 174T254 177Q265 150 260 121"
+          fill="none"
+          stroke="#6e1f2f"
+          stroke-opacity=".12"
+          stroke-width="10"
+          stroke-linecap="round"
+        />
+        <path
+          class="route"
+          d="M70 206Q112 181 155 174T254 177Q265 150 260 121"
+          fill="none"
+          stroke="#a87943"
+          stroke-width="3"
+          stroke-linecap="round"
+        />
+        <circle cx="70" cy="206" r="7" fill="#fffaf0" stroke="#a87943" stroke-width="3" />
+        <ellipse cx="260" cy="124" rx="23" ry="7" fill="#6e1f2f" opacity=".12" />
+        <g class="venue-pin">
+          <path
+            d="M260 121C250 109 237 96 237 83A23 23 0 0 1 283 83C283 96 270 109 260 121Z"
+            fill="#6e1f2f"
+          />
+          <circle cx="260" cy="83" r="10" fill="#f9e6be" />
+          <path
+            d="M255 82L260 87 266 80"
+            fill="none"
+            stroke="#6e1f2f"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </svg>
+      <span class="map-badge">Our wedding venue</span>
+      <span class="map-disclaimer">Illustrative map</span>
+    </span>
+    <span class="venue-map-info"
+      ><span class="venue-map-name">Jaganthapuru</span
+      ><span class="venue-map-caption">Open location in Google Maps</span></span
+    >
+  </a>
+  <div class="location-buttons">
+    <a
+      class="btn solid"
+      href="https://maps.app.goo.gl/kCyMooeXWBJdoKqZ8"
+      target="_blank"
+      rel="noopener"
+      >Get directions</a
+    ><button class="btn" id="copy">Copy address</button>
+  </div>
+</section>
+
+      <section class="section closing reveal">
+  <svg class="ganesh">
+    <use href="#ganesh" />
+  </svg>
+  <div class="ornament">· ❦ ·</div>
+  <h2>We can't wait to<br />celebrate with you</h2>
+  <p>Your presence will make our joy complete.</p>
+  <div class="monogram">S & L</div>
+  <p>With love,<br />the Mahapatro & Sahu families</p>
+  <div class="eyebrow" style="margin-top: 35px">Two hearts · One beautiful beginning</div>
+</section>
+
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

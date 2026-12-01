@@ -1,0 +1,53 @@
+/* Dense yellow marigold strings, rasterized once at 3x resolution. */
+.garlands {
+  height: 126px;
+  opacity: 0.92;
+  overflow: hidden;
+  align-items: flex-start;
+  padding: 0 7px;
+  z-index: 4;
+  pointer-events: none;
+}
+.garlands .garland,
+.garlands .garland:nth-child(2n),
+.garlands .garland:nth-child(3n) {
+  width: 24px;
+  height: 120px;
+  max-height: none;
+  flex: 0 0 24px;
+  object-fit: contain;
+  margin-top: var(--hang, 0px);
+  transform-origin: 50% 0;
+  animation: marigold-sway 5.5s ease-in-out infinite alternate;
+  animation-delay: var(--sway-delay, 0s);
+}
+@keyframes marigold-sway {
+  from {
+    transform: rotate(-3deg);
+  }
+  to {
+    transform: rotate(3deg);
+  }
+}
+@media (max-height: 700px) {
+  .garlands {
+    height: 100px;
+  }
+  .garlands .garland,
+  .garlands .garland:nth-child(2n),
+  .garlands .garland:nth-child(3n) {
+    width: 20px;
+    height: 100px;
+    flex-basis: 20px;
+  }
+}
+@media (min-width: 700px) {
+  .garlands {
+    max-width: none;
+    left: 0;
+    right: 0;
+    width: 100%;
+    transform: none;
+    padding-inline: 24px;
+  }
+}

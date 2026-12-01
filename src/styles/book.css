@@ -1,0 +1,147 @@
+.opening {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 35%, #fff6ed, #efd3d1);
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  perspective: 1400px;
+  transition: opacity 0.8s;
+  overflow: hidden;
+}
+
+.opening.leaving {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.opening-content {
+  text-align: center;
+  width: 100%;
+  padding: 25px;
+}
+
+.opening .eyebrow {
+  margin-bottom: 38px;
+}
+
+.book {
+  display: block;
+  position: relative;
+  width: min(66vw, 290px);
+  height: min(91vw, 395px);
+  margin: auto;
+  border: 0;
+  background: #f3e5ca;
+  box-shadow:
+    13px 16px 0 -5px #e0cfaf,
+    17px 20px 0 -7px #bda889,
+    24px 35px 65px #632d3e45;
+  border-radius: 4px 13px 13px 4px;
+  transform: rotate(-5deg);
+  transform-style: preserve-3d;
+  transition: transform 1.7s;
+}
+
+.book-cover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at 20% 30%, #93405444, transparent),
+    repeating-linear-gradient(95deg, #ffffff03 0px, #00000005 1px, transparent 3px), #6e1f2f;
+  border-radius: 4px 11px 11px 4px;
+  border-left: 9px solid #4c1321;
+  color: #e7c98e;
+  transform-origin: left center;
+  transition: transform 1.7s;
+  backface-visibility: hidden;
+  box-shadow: inset 0 0 25px #31091399;
+}
+
+.book-cover:before,
+.book-cover:after {
+  content: '';
+  position: absolute;
+  inset: 15px;
+  border: 1px solid #c5a364;
+}
+
+.book-cover:after {
+  inset: 21px;
+  border-color: #c5a36466;
+}
+
+.book .ganesh {
+  width: 75px;
+  height: 75px;
+  color: #e7c98e;
+  margin-bottom: 22px;
+}
+
+.book-title {
+  font-family: 'Playfair Display';
+  font-size: 32px;
+  line-height: 1.4;
+}
+
+.book-title i {
+  display: block;
+  font-size: 23px;
+  margin: 2px;
+}
+
+.book small {
+  margin-top: 25px;
+  font-size: 9px;
+}
+
+.book.open {
+  transform: scale(2.6) rotate(0deg);
+}
+
+.book.open .book-cover {
+  transform: rotateY(-150deg);
+}
+
+.tap {
+  margin-top: 42px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--wine);
+}
+
+.opening-rose {
+  position: absolute;
+  width: 190px;
+  pointer-events: none;
+  filter: blur(1px);
+}
+
+.opening-rose.a {
+  left: -70px;
+  bottom: 3%;
+  rotate: 30deg;
+}
+
+.opening-rose.b {
+  right: -90px;
+  top: 2%;
+  width: 240px;
+  filter: blur(3px);
+}
+
+.loader {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  border: 1px solid #c9a66a;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  vertical-align: middle;
+  margin-right: 9px;
+}

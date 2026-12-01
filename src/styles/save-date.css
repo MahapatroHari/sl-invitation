@@ -1,0 +1,140 @@
+.date-section {
+  padding-top: 65px;
+}
+
+.scroll-shell {
+  position: relative;
+  margin: 36px auto 20px;
+  max-width: 340px;
+  padding-top: 12px;
+}
+
+.rod {
+  position: absolute;
+  top: 0;
+  left: -5px;
+  right: -5px;
+  height: 15px;
+  border-radius: 12px;
+  background: linear-gradient(#9b6c2e, #ffe6a5 42%, #bb8d41 65%, #8d6029);
+  box-shadow: 0 5px 10px #6b391b22;
+  z-index: 2;
+}
+
+.rod:before,
+.rod:after {
+  content: '◆';
+  position: absolute;
+  top: -7px;
+  font-size: 23px;
+  color: #b88b43;
+}
+
+.rod:before {
+  left: -8px;
+}
+
+.rod:after {
+  right: -8px;
+}
+
+.scroll-paper {
+  height: 26px;
+  overflow: hidden;
+  background: linear-gradient(90deg, #e9d3a6, #fff5d9 15%, #fff8e7 80%, #e5c997);
+  transition: height 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+  box-shadow: 0 14px 24px #6e1f2f13;
+}
+
+.scroll-shell.unrolled .scroll-paper {
+  height: 315px;
+}
+
+.scroll-inner {
+  height: 300px;
+  margin: 9px;
+  border: 1px solid #c3a064;
+  padding: 20px;
+  position: relative;
+}
+
+.scroll-inner .ganesh {
+  width: 43px;
+  height: 43px;
+}
+
+.date-number {
+  font: 72px/1.1 'Playfair Display';
+  color: var(--wine);
+  margin: 8px;
+}
+
+.date-month {
+  font: 26px 'Playfair Display';
+  margin: 4px;
+}
+
+.date-meta {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.corner-rose {
+  position: absolute;
+  width: 65px;
+  right: -14px;
+  bottom: -15px;
+}
+
+.corner-rose.second {
+  right: auto;
+  left: -17px;
+  top: -10px;
+  rotate: 180deg;
+}
+
+.tassel {
+  display: block;
+  position: relative;
+  border: 0;
+  background: transparent;
+  margin: auto;
+  padding: 0 30px;
+  color: #aa7c35;
+  touch-action: pan-x;
+}
+
+.tassel:before {
+  content: '';
+  display: block;
+  margin: auto;
+  width: 2px;
+  height: 45px;
+  background: #b7934e;
+}
+
+.tassel span {
+  display: block;
+  font-size: 38px;
+  line-height: 35px;
+}
+
+.pull-hint {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #97703a;
+  margin: 10px 0 25px;
+}
+
+.finger {
+  display: inline-block;
+  animation: bob 1.6s infinite;
+  font-size: 20px;
+}
+
+.countdown {
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-variant-numeric: tabular-nums;
+  margin: 28px -10px 20px;
+}

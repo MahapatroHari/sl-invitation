@@ -1,0 +1,169 @@
+@keyframes zoom {
+  to {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: rotate(-5deg);
+  }
+
+  to {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(7px);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes letter {
+  from {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: none;
+  }
+}
+
+@keyframes bloom {
+  from {
+    transform: scale(0.86) rotate(-6deg);
+  }
+
+  to {
+    transform: scale(1) rotate(5deg);
+  }
+}
+
+@keyframes twinkle {
+  50% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+}
+
+@keyframes route {
+  to {
+    stroke-dashoffset: -30;
+  }
+}
+
+@keyframes fall {
+  to {
+    transform: translate3d(var(--drift), 95vh, 0) rotate(550deg);
+    opacity: 0;
+  }
+}
+
+@media (max-height: 700px) {
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero-content {
+    padding-top: 12px;
+  }
+
+  .hero .ganesh {
+    margin-bottom: 9px;
+    width: 43px;
+    height: 43px;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+    margin-top: 10px;
+  }
+
+  .amp {
+    margin: 5px;
+  }
+
+  .invite-line {
+    margin: 12px auto 4px;
+  }
+
+  .hero-arch {
+    inset: 32px 23px 20px;
+  }
+}
+
+@media (min-width: 700px) {
+  .hero-arch {
+    max-width: 460px;
+    left: 50%;
+    right: auto;
+    width: 460px;
+    transform: translateX(-50%);
+  }
+
+  .decor {
+    width: 210px;
+  }
+
+  .decor.left {
+    left: -70px;
+  }
+
+  .decor.right {
+    right: -70px;
+  }
+}
+
+@media (max-height: 550px) {
+  .hero {
+    min-height: 0;
+  }
+
+  .hero-content {
+    padding: 0;
+  }
+
+  .hero .ganesh {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 4px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+    margin: 5px 0;
+  }
+
+  .hero .parent {
+    font-size: 10px;
+  }
+
+  .hero .amp {
+    font-size: 22px;
+    margin: 2px;
+  }
+
+  .invite-line {
+    font-size: 10px;
+    margin: 5px auto;
+  }
+
+  .hero .eyebrow {
+    font-size: 8px;
+  }
+
+  .scroll-arrow {
+    font-size: 19px;
+  }
+}

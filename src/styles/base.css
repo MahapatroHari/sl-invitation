@@ -1,0 +1,264 @@
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../../assets/fonts/montserrat-regular.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(../../assets/fonts/montserrat-medium.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../../assets/fonts/montserrat-semibold.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../../assets/fonts/playfair-display-regular.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(../../assets/fonts/playfair-display-medium.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../../assets/fonts/playfair-display-semibold.ttf) format('truetype');
+}
+
+:root {
+  --wine: #6e1f2f;
+  --gold: #b58b48;
+  --paper: #fff9ee;
+  --ink: #492932;
+  --scroll: 0px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  overflow-x: hidden;
+}
+
+body.locked {
+  overflow: hidden;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #b58b48;
+  outline-offset: 6px;
+}
+
+h1,
+h2,
+h3,
+.serif {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: clamp(32px, 7vw, 45px);
+  margin: 10px 0 18px;
+}
+
+p {
+  line-height: 1.8;
+}
+
+small,
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  line-height: 1.8;
+}
+
+.eyebrow {
+  color: #97703a;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.ornament {
+  color: var(--gold);
+  margin: 20px auto;
+  letter-spacing: 12px;
+}
+
+.ganesh {
+  width: 65px;
+  height: 65px;
+  color: var(--gold);
+  display: block;
+  margin: 0 auto;
+}
+
+.section {
+  position: relative;
+  padding: 80px 24px;
+  text-align: center;
+  max-width: 600px;
+  margin: auto;
+}
+
+.section.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.9s,
+    transform 0.9s;
+}
+
+.section.visible {
+  opacity: 1;
+  transform: none;
+}
+
+main {
+  background:
+    radial-gradient(ellipse at 0% 40%, #f4d7d460, transparent 50%),
+    radial-gradient(ellipse at 100% 70%, #f3d8d270, transparent 45%);
+}
+
+.sub {
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 310px;
+  margin: 0 auto 28px;
+  color: #876d6d;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 12px 21px;
+  border: 1px solid var(--gold);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--wine);
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.btn.solid {
+  background: var(--wine);
+  border-color: var(--wine);
+  color: #fff4dd;
+}
+
+.music {
+  position: fixed;
+  right: 17px;
+  top: max(17px, env(safe-area-inset-top));
+  z-index: 30;
+  width: 43px;
+  height: 43px;
+  border: 1px solid #c7a86a;
+  border-radius: 50%;
+  background: #fff9eee8;
+  color: var(--wine);
+  box-shadow: 0 4px 20px #6e1f2f14;
+}
+
+.decor {
+  position: fixed;
+  pointer-events: none;
+  z-index: 6;
+  width: 135px;
+  opacity: 0.8;
+  transform: translateY(var(--scroll));
+}
+
+.decor.left {
+  left: -67px;
+  top: 37%;
+  rotate: 25deg;
+}
+
+.decor.right {
+  right: -67px;
+  bottom: 8%;
+  rotate: -35deg;
+}
+
+.rose {
+  width: 100%;
+  animation: sway 7s ease-in-out infinite alternate;
+}
+
+.garlands {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 95px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 4;
+  display: flex;
+  justify-content: space-around;
+}
+
+.garland {
+  width: 15px;
+  object-fit: fill;
+  transform-origin: top;
+  animation: sway 5s ease-in-out infinite alternate;
+}
+
+.garland:nth-child(2n) {
+  height: 65px;
+  animation-delay: -2s;
+}
+
+.garland:nth-child(3n) {
+  height: 90px;
+}

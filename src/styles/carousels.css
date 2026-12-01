@@ -1,0 +1,149 @@
+.carousel {
+  position: relative;
+  height: 415px;
+  perspective: 1000px;
+  touch-action: pan-y;
+  margin: 32px -24px 10px;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 77%;
+  height: 385px;
+  left: 11.5%;
+  top: 10px;
+  border: 1px solid #cdb58a;
+  border-radius: 150px 150px 10px 10px;
+  background: #fbf1e2;
+  overflow: hidden;
+  transition:
+    transform 0.55s,
+    opacity 0.55s,
+    filter 0.55s;
+  transform: translateX(0);
+  box-shadow: 0 14px 25px #6e1f2f13;
+}
+
+.slide.prev {
+  transform: translateX(-90%) rotateY(27deg) scale(0.83);
+  filter: blur(2px);
+  opacity: 0.55;
+}
+
+.slide.next {
+  transform: translateX(90%) rotateY(-27deg) scale(0.83);
+  filter: blur(2px);
+  opacity: 0.55;
+}
+
+.slide.hidden {
+  transform: scale(0.7);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scene {
+  height: 140px;
+  width: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+}
+
+.event-content {
+  padding: 10px 15px;
+}
+
+.event-content h3 {
+  font-size: 29px;
+  margin: 4px 0 10px;
+}
+
+.event-content p {
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.event-icon {
+  display: inline-block;
+  color: var(--gold);
+  animation: sway 3s infinite alternate;
+}
+
+.dress {
+  border-top: 1px solid #b9956338;
+  margin: 15px 0 0;
+  padding: 12px 0;
+  font-size: 11px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  vertical-align: middle;
+  margin: 0 5px;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.arrow {
+  border: 1px solid #c9ae80;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--wine);
+  font-size: 22px;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  border: 0;
+  border-radius: 50%;
+  width: 7px;
+  height: 7px;
+  background: #d8c9b9;
+  padding: 0;
+}
+
+.dot.active {
+  background: var(--wine);
+  box-shadow: 0 0 0 3px #6e1f2f12;
+}
+
+.story .carousel {
+  height: 390px;
+}
+
+.story .slide {
+  height: 360px;
+  border-radius: 5px;
+  background: #fffaf0;
+  padding: 9px;
+}
+
+.story img {
+  width: 100%;
+  height: 285px;
+  object-fit: cover;
+}
+
+.story .slide:first-child img {
+  object-position: center 42%;
+}
+
+.story figcaption {
+  font: italic 19px 'Playfair Display';
+  padding: 16px 0;
+}

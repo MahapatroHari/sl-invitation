@@ -1,0 +1,104 @@
+.hero {
+  height: 100svh;
+  min-height: 560px;
+  padding: 25px 25px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-arch {
+  position: absolute;
+  inset: 55px 27px 28px;
+  border: 1px solid #bf995d;
+  border-radius: 48% 48% 4px 4px;
+  overflow: hidden;
+}
+
+.hero-arch:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#fff9eee8, #fff9eec9 45%, #fff9eee8);
+}
+
+.hero-arch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 44%;
+  filter: blur(3px);
+  animation: zoom 24s ease-in-out infinite alternate;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 370px;
+  padding-top: 28px;
+}
+
+.hero .ganesh {
+  width: 52px;
+  height: 52px;
+  border: 1px solid #c4a265;
+  border-radius: 50%;
+  padding: 6px;
+  margin-bottom: 16px;
+}
+
+.hero .eyebrow {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 9vw, 49px);
+  line-height: 1.15;
+  margin: 17px -10px 8px;
+  color: var(--wine);
+  min-height: 1.15em;
+}
+
+.hero .parent {
+  font-size: 11px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.amp {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-size: 30px;
+  color: var(--gold);
+  margin: 9px 0;
+}
+
+.hero .bride {
+  margin-top: 0;
+}
+
+.invite-line {
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 22px auto 15px;
+  max-width: 260px;
+}
+
+.scroll-arrow {
+  display: block;
+  text-decoration: none;
+  color: var(--gold);
+  font-size: 26px;
+  animation: bob 2s infinite;
+}
+
+.typed span {
+  display: inline-block;
+  animation: letter 0.65s both;
+  white-space: pre;
+}

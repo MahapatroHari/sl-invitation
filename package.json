@@ -1,0 +1,9 @@
+{
+  "name": "siva-lucky-wedding-invitation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/dev.mjs",
+    "build": "node tools/build.mjs"
+  }
+}

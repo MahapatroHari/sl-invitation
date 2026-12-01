@@ -1,0 +1,45 @@
+<svg style="position: absolute; width: 0; height: 0" aria-hidden="true">
+  <defs>
+    <symbol id="ganesh" viewBox="0 0 100 100">
+      <g
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M38 32Q50 19 62 32L59 22H41Z M44 18L50 10 56 18M39 38C16 23 12 64 34 65L39 49M61 38C84 23 88 64 66 65L61 49M40 35Q50 29 60 35L61 49Q57 58 52 60L52 71Q52 83 64 77Q70 72 62 69M40 36L39 48Q41 58 47 60M45 43h1M55 43h1M50 37v6M34 64Q20 72 26 82Q35 89 46 81M66 62Q80 70 76 82Q67 89 57 83M21 89Q50 96 79 89M31 55l-6-7M69 55l6-7"
+        />
+        <path d="M46 52q4 3 8 0" />
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<div class="opening" id="opening">
+  <img class="opening-rose a rose-asset" alt="" /><img class="opening-rose b rose-asset" alt="" />
+  <div class="opening-content">
+    <div class="eyebrow">A little book of forever</div>
+    <button
+      class="book"
+      id="book"
+      aria-label="Open Siva Shankar and Lucky's wedding invitation"
+      disabled
+    >
+      <div class="book-cover">
+        <svg class="ganesh">
+          <use href="#ganesh" />
+        </svg>
+        <div class="book-title">Siva Shankar<i>&</i>Lucky</div>
+        <small>The wedding invitation<br />January 2027</small>
+      </div>
+    </button>
+    <div class="tap" id="load-status" role="status">
+      <span class="loader"></span>Preparing your invitation
+    </div>
+  </div>
+</div>
+<div class="decor left"><img class="rose rose-asset" alt="" /></div>
+<div class="decor right"><img class="rose rose-asset" alt="" /></div>
+<button class="music" id="music-button" aria-label="Play music" hidden>♫</button
+><audio id="music" preload="auto" loop src="assets/audio/wedding-instrumental.mp3"></audio>
